@@ -26,4 +26,4 @@ Official technical documentation, installation instructions, and workflow guides
 
 * **In-App Support**: Navigate to `Help → Report Bug / Suggest Feature...` to submit feedback with automatic system diagnostics.
 * **Issue Tracker**: Open a ticket under the [Issues](https://github.com/khalidfer/bookfactorypro/issues) tab for bug reports or feature requests.
-* **Developer**: [Khalid Fer](https://www.youtube.com/c/KhalidFer) · [khalidfer.com](https://khalidfer.com)
+* **Developer**: [Khalid Fer](https://www.youtube.com/c/KhalidFer) · [khalidfer.com](https://khalidfer.blogspot.com)
