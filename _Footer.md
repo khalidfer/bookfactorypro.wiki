@@ -1,0 +1,3 @@
+**KDP Book Factory Pro** · Developed by [Khalid Ferchach (Khalid Fer)](https://www.youtube.com/c/KhalidFer)
+
+[Official Website](https://khalidfer.github.io/bookfactorypro/) · [GitHub](https://github.com/bookfactorypro) · [YouTube](https://www.youtube.com/@BOOKFACTORYPRO) · [X (Twitter)](https://x.com/bookfactorypro) · [Instagram](https://www.instagram.com/bookfactorypro) · [Pinterest](https://www.pinterest.com/bookfactorypro) · [Reddit](https://www.reddit.com/user/bookfactorypro)
